@@ -1,0 +1,21 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Tidycensus Intro"
+  sidebar:
+    style: "docked"
+    #collapse-level: 1
+    #logo: image/owl.png
+    #logo-href: src/1.qmd
+    search: true   
+    contents:
+      - href: Index.qmd
+  
+      
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
