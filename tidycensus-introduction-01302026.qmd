@@ -1,5 +1,5 @@
 ---
-title: "Introduction to tidycensusc"
+title: "Introduction to tidycensus"
 format: html
 editor: visual
 ---
