@@ -1,5 +1,5 @@
 ---
-title: "Introduction to tidycensus - 01302026"
+title: "Introduction to tidycensusc"
 format: html
 editor: visual
 ---
@@ -590,7 +590,7 @@ We'll create a choropleth map showing the percent of vacant housing by census tr
 #calculate percentage
 # create new column "percent_vacant":
 
-vacant_housing_final<-vacant_housing_wide |>
+vacant_housing_final<-vacant_housing_or_county_wide |>
   mutate(percent_vacant=(vacant_housing/total_housing)*100)
 
 
